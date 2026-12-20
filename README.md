@@ -1,15 +1,22 @@
 # Heart Disease Prediction Model with Machine Learning Algorithms
 
-## Objective of the Project 
-The primary objective of creating the heart disease prediction model is to develop a robust and accurate tool for early detection and risk assessment of heart diseases. By leveraging machine learning algorithms, the model aims to analyze diverse medical parameters and provide timely predictions, enabling proactive healthcare interventions. Ultimately, the goal is to enhance preventive care strategies and contribute to better patient outcomes by identifying potential heart-related risks in advance.
+[![Springer Publication](https://img.shields.io/badge/Published-Springer-blue.svg)](https://link.springer.com/chapter/10.1007/978-981-97-7532-3_25)
+[![Accuracy](https://img.shields.io/badge/Max%20Accuracy-93.2%25-brightgreen.svg)](#results)
 
-## Data Source Used
-https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction
+## Objective
+The primary objective of this project is to develop a robust and accurate machine learning system for the early detection and risk assessment of heart disease. By analyzing diverse clinical and medical parameters, the model provides timely risk predictions to support proactive healthcare interventions and improve preventive care outcomes.
 
-## Machine Learning Algorithms Used:
-1. MaxVoting
+## Live Demo / Project Website
+🔗 **[View Project Website](https://github.com/SimranS22/HDPMWebsite)**
+
+## Dataset
+* **Source:** [Heart Failure Prediction Dataset (Kaggle)](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction)
+
+## Machine Learning Algorithms Evaluated
+We trained, tuned, and benchmarked nine classification algorithms to identify the best-performing model:
+1. **Max Voting Classifier (Ensemble)** — *Best Performing (~93.2% Accuracy)*
 2. Logistic Regression
-3. Bagging
+3. Bagging Classifier
 4. Gradient Boosting Classifier
 5. Naïve Bayes
 6. Support Vector Machine (SVM)
@@ -17,7 +24,15 @@ https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction
 8. Random Forest Classifier
 9. Decision Tree Classifier
 
-[Maximum Accuracy achieved: 93% (approx) using MaxVoting]
+## Publication
+This work has been peer-reviewed and published as a book chapter by **Springer** following presentation at **EAIT 2024** (Kolkata, India):
 
-## Website
-[Click here to access project website](https://github.com/SimranS22/HDPMWebsite)
+* **Chapter Title:** Heart Disease Prediction by Machine Learning
+* **Book:** *Machine Learning for Social Transformation* (Springer, Singapore)
+* **Conference:** Emerging Applications of Information Technology (EAIT 2024)
+* **DOI / Link:** https://link.springer.com/chapter/10.1007/978-981-97-7532-3_25
+
+### Citation
+If you use this work or find it helpful, please cite our Springer chapter:
+
+> Mishra, A., Sharma, S., Dutta, S., Banerjee, A., Payra, A. K., Saha, B., & Ghosh, A. (2024). Heart Disease Prediction by Machine Learning. In: Mandal, J.K., De, D. (eds) Machine Learning for Social Transformation. EAIT 2024. Lecture Notes in Networks and Systems, vol 1131. Springer, Singapore. https://doi.org/10.1007/978-981-97-7532-3_25
