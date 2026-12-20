@@ -1,4 +1,4 @@
-# Heart Disease Prediction Model with Machine Learning Algorithms
+# Heart Disease Prediction by Machine Learning
 
 [![Springer Publication](https://img.shields.io/badge/Published-Springer-blue.svg)](https://link.springer.com/chapter/10.1007/978-981-97-7532-3_25)
 [![Accuracy](https://img.shields.io/badge/Max%20Accuracy-93.2%25-brightgreen.svg)](#results)
